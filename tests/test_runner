@@ -1,0 +1,11 @@
+#!/bin/bash
+# This script runs the unit and integration tests for the EpollEventDrivenServer project.
+cd $(dirname $0)
+
+# Run unit tests
+echo 'Running unit tests...'
+make test-unit
+
+# Run integration tests
+echo 'Running integration tests...'
+make test-integration
